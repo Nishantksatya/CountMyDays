@@ -17,7 +17,9 @@ Android 8.0 (API 26) and newer.
   (epoch day modulo quote count), so it is stable all day long.
 - **Daily reminder notification** via WorkManager, with a user-configurable time
   (default 08:00). Re-armed automatically after device reboot and after each notification.
-- **Home screen widget** showing the day count, target date and today's quote.
+- **Home screen widget** showing the day count, target date and today's quote. The
+  quote font automatically fits the widget: it scales up on larger widgets and shrinks
+  to fit long quotes, updating whenever the widget is resized.
 - **Settings screen** with Material date picker, reminder toggle and time picker.
 - Clean minimal Material 3 design, English only, no internet permission needed.
 

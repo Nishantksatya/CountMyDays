@@ -28,7 +28,7 @@
     <string name="settings_quote_count">%1$d quotes included - works fully offline</string>
     <string name="settings_quote_hint">A new quote appears every day at midnight. Your countdown date and reminder settings are stored only on this device.</string>
     <string name="about_title">ABOUT</string>
-    <string name="about_version">CountMyDays 1.0</string>
+    <string name="about_version">CountMyDays 1.1</string>
     <string name="about_hint">Built for Android 16 (API 36). Default countdown date: 10 March 2027.</string>
 
     <!-- Notification -->

@@ -11,16 +11,21 @@ android {
         applicationId = "com.countmydays.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     signingConfigs {
         create("release") {
-            storeFile = file("C:\\Users\\Nisha\\AppData\\Local\\Temp\\opencode\\countmydays.keystore")
-            storePassword = "countmydays123"
-            keyAlias = "countmydays"
-            keyPassword = "countmydays123"
+            val defaultKeystore = if (System.getProperty("os.name").lowercase().contains("win")) {
+                "C:\\Users\\Nisha\\AppData\\Local\\Temp\\opencode\\countmydays.keystore"
+            } else {
+                "${System.getProperty("user.home")}/.countmydays/countmydays.keystore"
+            }
+            storeFile = file(System.getenv("COUNTMYDAYS_KEYSTORE") ?: defaultKeystore)
+            storePassword = System.getenv("COUNTMYDAYS_STORE_PASSWORD") ?: "countmydays123"
+            keyAlias = System.getenv("COUNTMYDAYS_KEY_ALIAS") ?: "countmydays"
+            keyPassword = System.getenv("COUNTMYDAYS_KEY_PASSWORD") ?: "countmydays123"
         }
     }
 
